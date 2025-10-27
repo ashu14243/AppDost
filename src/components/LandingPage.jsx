@@ -3,7 +3,7 @@ import { ArrowRight, Check, Shield, Clock, Monitor, Smartphone, Target, Rocket }
 
 export default function LandingPage() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-purple-100 via-pink-50 to-blue-100">
+    <div className="min-h-screen bg-gradient-to-br from-purple-300 via-pink-50 to-blue-300">
       {/* Hero Section */}
       <div className="container mx-auto px-4 sm:px-6 lg:px-24 pt-12 pb-32 sm:pb-40 lg:pb-48">
         {/* Badge */}
