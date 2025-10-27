@@ -25,7 +25,7 @@ export default function DevelopmentProcess() {
   ];
 
   return (
-    <div className="bg-gradient-to-br from-indigo-600 via-purple-600 to-indigo-700 py-16 sm:mx-24 px-4 sm:px-6 lg:px-8">
+    <div className="bg-gradient-to-br from-indigo-600 via-purple-600 to-indigo-700 py-16 lg:mx-24 sm:px-6 lg:px-8">
       <div className="max-w-4xl mx-auto">
         {/* Header */}
         <div className="text-center mb-16">
